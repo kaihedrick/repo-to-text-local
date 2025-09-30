@@ -1,9 +1,12 @@
 # Output files
 data/
-*.md
 *.txt
 *.json
 *.xml
+
+# Generated packed files (but allow README.md)
+packed-*.md
+*-packed-*.md
 
 # Dependencies
 node_modules/
